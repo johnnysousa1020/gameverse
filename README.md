@@ -1,16 +1,64 @@
-# React + Vite
+# GameVerse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GameVerse é uma plataforma desenvolvida com React que
+permite descobrir novos jogos, visualizar detalhes, assistir
+trailers e salvar favoritos.
 
-Currently, two official plugins are available:
+🔗 Link do projeto: https://johnnysousa1020.github.io/gameverse/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔍 Busca de jogos em tempo real
+- 🎮 Catálogo de jogos populares
+- 📈 Jogos em alta
+- 🏆 Jogos mais bem avaliados
+- ❤️ Sistema de favoritos
+- 🎥 Trailers dos jogos
+- 📱Design responsivo
+- 👤 Menu de perfil interativo
+- 🎯 Detalhes completos dos jogos
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias Utilizadas
+
+- React
+- React Router DOM
+- Axios
+- RAWG API
+- Swiper JS
+- React Icons
+- CSS3
+- Vite
+
+---
+
+## 📚 Aprendizados
+
+Este projeto foi desenvolvido para praticar:
+
+- Consumo de APIs REST
+- React Hooks
+- React Router
+- Componentização
+- Gerenciamento de estado
+- Responsividade
+- Armazenamento Local (LocalStorage)
+
+---
+
+## 🎯 Futuras melhorias
+
+- Sistema de autenticação
+- Tema claro e escuro
+- Filtros avançados
+- Lista de desejos
+- Avaliação de jogos
+
+---
+
+## 👤 Autor
+
+Desenvolvido por Johnny Sousa.
