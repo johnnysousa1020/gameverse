@@ -1,0 +1,14 @@
+.favorites-page{
+    padding: 40px;
+    color: white;
+}
+
+.favorites-page h1{
+    margin-bottom: 30px;
+}
+
+.favorites-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}

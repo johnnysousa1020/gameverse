@@ -1,0 +1,51 @@
+.game-row{
+    padding: 40px 80px;
+}
+
+.row-header{
+    margin-bottom: 25px;
+}
+
+.row-header h2{
+    color: white;
+    font-size: 2rem;
+}
+
+.swiper-button-next, .swiper-button-prev{
+    color: #8b5cf6;
+    transition: 0.5s;
+}
+
+/*
+    width: 45px;
+    height: 45px;
+    background: rgba(139,92,246,0.15);
+    border: 1px solid rgba(139,92,246,0.4);
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+*/
+
+.swiper-button-next::after, .swiper-button-prev::after{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.swiper-button-next:hover, .swiper-button-prev:hover{
+    color: #a78bfa;
+}
+
+@media (max-width: 1024px) {
+    .game-row{
+        padding: 30px 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .game-row{
+        padding: 25px 15px;
+    }
+
+    .row-header h2{
+        font-size: 1.5rem;
+    }
+}

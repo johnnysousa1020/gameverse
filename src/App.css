@@ -1,0 +1,39 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: #050816;
+}
+
+.games-section{
+  padding: 50px 80px;
+}
+
+.games-section h2{
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.games-container{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.no-results{
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-results h2{
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.no-results p{
+  color: #aaa;
+}
